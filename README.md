@@ -21,7 +21,20 @@ Before running the app, make sure you have:
 
 ## Quick Start
 
-1. Clone the repository:
+1. Create your project from this starter (choose one):
+
+Use GitHub template:
+
+- Click **Use this template** on GitHub
+- Create your new repository
+- Clone your new repository locally:
+
+```sh
+$ git clone https://github.com/<your-username>/<your-project-name>.git
+$ cd <your-project-name>
+```
+
+Or clone this starter directly:
 
 ```sh
 $ git clone --depth 1 https://github.com/joshxfi/ai-sdk-ollama-starter.git your-project-name
