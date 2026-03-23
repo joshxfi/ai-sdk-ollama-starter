@@ -24,13 +24,11 @@ export default function Chat() {
                 message.role === "user",
             })}
           >
-            {message.parts.map((part, i) => {
+            {message.parts.map((part) => {
               switch (part.type) {
                 case "text":
                   return (
-                    <Streamdown key={`${message.id}-${i}`}>
-                      {part.text}
-                    </Streamdown>
+                    <Streamdown key={`${message.id}`}>{part.text}</Streamdown>
                   );
                 default:
                   return null;
